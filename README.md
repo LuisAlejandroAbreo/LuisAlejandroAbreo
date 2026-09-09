@@ -27,7 +27,6 @@ Me caracterizo por una alta capacidad de aprendizaje y adaptabilidad al ecosiste
 #### **Control de Versiones, Metodologías e IA**
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-008080?style=for-the-badge&logo=scrum alliance&logoColor=white)
 ![AI Tools](https://img.shields.io/badge/AI_Tools-00A4EF?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
@@ -39,10 +38,3 @@ Me caracterizo por una alta capacidad de aprendizaje y adaptabilidad al ecosiste
 - **Enfoque Principal:** Dominio de múltiples lenguajes de programación, automatización de procesos, metodologías ágiles (Scrum) y trabajo colaborativo en equipo.
 
 ---
-
-### 📈 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_DE_GITHUB&show_icons=true&theme=tokyonight" alt="Estadísticas de GitHub" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_DE_GITHUB&layout=compact&theme=tokyonight" alt="Lenguajes más usados" width="48%" />
-</p>
