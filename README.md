@@ -94,7 +94,6 @@ Me caracterizo por una rápida adaptabilidad tecnológica, enfoque en la optimiz
 | **Programación Modular en Python** & Manejo de JSON | **Resolución de Problemas Complejos** |
 
 ---
----
 
 <p align="center">
   🌐 Conéctate conmigo en <a href="https://github.com/LuisAlejandroAbreo">GitHub</a> | Formándome continuamente en <b>Campuslands</b> & <b>Lean Solutions Group</b>
