@@ -58,9 +58,7 @@ Trabajo en **Lean Solutions Group** y me formo en **Campuslands**, en equipos á
 <img src="https://skillicons.dev/icons?i=js,html,css&perline=8" alt="frontend"/>
 
 ### 🧰 Herramientas, DevOps y Automatización
-<img src="https://skillicons.dev/icons?i=git,github,vscode,netbeans,n8n&perline=8" alt="tools"/>
-
-<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,netbeans,n8n&perline=3" alt="tools"/>
 
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
