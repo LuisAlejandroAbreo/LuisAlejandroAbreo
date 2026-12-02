@@ -171,7 +171,7 @@ Trabajo en **Lean Solutions Group** y me formo en **Campuslands**, en equipos á
 ### 📫 Conectemos
 
 [![GitHub](https://img.shields.io/badge/GitHub-LuisAlejandroAbreo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuisAlejandroAbreo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://co.linkedin.com/in/luis-alejandro-abreo-carrillo-25a896344)
 [![Email](https://img.shields.io/badge/Email-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
 
 *Formándome continuamente en* **Campuslands** *&* **Lean Solutions Group** 💙
