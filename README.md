@@ -139,16 +139,9 @@ Trabajo en **Lean Solutions Group** y me formo en **Campuslands**, en equipos á
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=LuisAlejandroAbreo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d9ff&icon_color=00d9ff&include_all_commits=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisAlejandroAbreo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d9ff" alt="top langs"/>
-
 <br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=LuisAlejandroAbreo&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d9ff&fire=ff6b35&currStreakLabel=00d9ff" alt="streak"/>
-
 <br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisAlejandroAbreo&bg_color=0f0c29&color=00d9ff&line=302b63&point=ffffff&area=true&hide_border=true" alt="activity graph" width="95%"/>
 
 </div>
 
